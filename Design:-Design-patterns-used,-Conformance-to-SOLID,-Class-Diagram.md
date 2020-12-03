@@ -1,5 +1,5 @@
 ### link to javaDoc
-https://java-doc-advisor-oop.herokuapp.com/
+[link](https://java-doc-advisor-oop.herokuapp.com/)
 
 ### Design patterns used
 
