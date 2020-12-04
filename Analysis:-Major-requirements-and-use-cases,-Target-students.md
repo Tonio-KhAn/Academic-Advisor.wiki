@@ -14,7 +14,8 @@ A student enters their ID number as well as the semester in which they are regis
 Student with GPA lower than 2 wants advising
 ### Type: 
 Primary
-### Description:  The student enters their ID number as well as the semester in which they are registering. The application will then provide a list of recommended courses. Based on the courses the student failed, the application will exclude any courses in that semester if the failed courses are prerequisites for them. The student would be given a message to only pick 3 courses
+### Description:  
+The student enters their ID number as well as the semester in which they are registering. The application will then provide a list of recommended courses. Based on the courses the student failed, the application will exclude any courses in that semester if the failed courses are prerequisites for them. The student would be given a message to only pick 3 courses
 
 ***
 
