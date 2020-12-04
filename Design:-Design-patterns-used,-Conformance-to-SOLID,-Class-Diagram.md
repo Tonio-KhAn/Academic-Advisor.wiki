@@ -13,4 +13,5 @@
 
 ### Class Diagram
 
-
+![classd](https://github.com/Tonio-KhAn/Academic-Advisor/blob/main/wikiImages/ClassDiagram1.jpg)
+[link to full size diagram](https://github.com/Tonio-KhAn/Academic-Advisor/blob/main/wikiImages/ClassDiagram1.jpg)
