@@ -1,4 +1,5 @@
 ### Team Members
+![team](https://github.com/Tonio-KhAn/Academic-Advisor/blob/main/wikiImages/team.JPG)
 
 # Antonio Khan - 816015626
 
