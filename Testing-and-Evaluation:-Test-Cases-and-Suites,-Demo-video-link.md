@@ -65,6 +65,7 @@
 > * COMP 2611 - Data Structures
 > * MATH 2250 - Industrial Statistics
 
+# testing can be seen in link below
 
 
 ### Demo video link
