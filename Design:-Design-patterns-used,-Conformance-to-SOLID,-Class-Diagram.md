@@ -3,6 +3,9 @@
 
 ### Design patterns used
 
+# Composite pattern 
+# Command pattern 
+
 ### Conformance to SOLID
 
 ### Class Diagram
