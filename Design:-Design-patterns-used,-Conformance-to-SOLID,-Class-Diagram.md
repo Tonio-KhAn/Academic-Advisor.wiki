@@ -1,3 +1,6 @@
+# Design
+![app](https://github.com/Tonio-KhAn/Academic-Advisor/blob/main/wikiImages/app.JPG)
+
 ### link to javaDoc
 [link](https://java-doc-advisor-oop.herokuapp.com/)
 
